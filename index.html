@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+  // ====== EIGEN CODING REAL CLOUD CONNECTION INTERACTION ======
+const supabaseUrl = 'https://supabase.co';
+const supabaseKey = 'sb_publishable_U614Eg4YzfdJYmAEfknnZQ_y8PFEGnM'; // 네 메모장 탭에 있는 그 엄청 긴 키를 여기에 정확히 붙여넣어줘!
+const supabase = window.supabase ? window.supabase.createClient(supabaseUrl, supabaseKey) : null;
+// ============================================================
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EIGEN CODING - The Next Paradigm</title>
